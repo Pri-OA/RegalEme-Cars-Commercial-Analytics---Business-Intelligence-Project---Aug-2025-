@@ -163,7 +163,7 @@ Commercial Analytics | Data & Business Intelligence | Reporting & Performance An
 | Detail | Information |
 |---|---|
 | Project Type | Real Remote Professional Work (Employed Engagement) |
-| Project Period | [August 2025 - November 2025] |
+| Project Period | August 2025 - November 2025 |
 | Status | Completed |
 | Portfolio Version | Adapted for professional analytics and BI portfolio presentation |
 
