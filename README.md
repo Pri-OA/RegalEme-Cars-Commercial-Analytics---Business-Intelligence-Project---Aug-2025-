@@ -7,7 +7,7 @@
 - Project Period: August 2025 – November 2025
 - Project Type: Remote Job Contract
 - Status: Completed
-- Primary Tools: Power BI · Power Query · DAX
+- Primary Tools: Excel · Power BI · Power Query · DAX · Power Automate
 - Supporting Tools: SQL
 
 ## 📌 Project Overview
