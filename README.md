@@ -159,4 +159,4 @@ Commercial Analytics | Data & Business Intelligence | Reporting & Performance An
 
 ---
 
-*Part of my data analytics and business intelligence portfolio. Built using Excel, Power BI and DAX.*
+*This is a real work I was employed for, dataset is altered and used as part of my data analytics and business intelligence portfolio. Built using Excel, Power BI and DAX.*
