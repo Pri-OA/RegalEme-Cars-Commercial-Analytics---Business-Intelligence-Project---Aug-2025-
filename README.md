@@ -158,5 +158,15 @@ Commercial Analytics | Data & Business Intelligence | Reporting & Performance An
 - **GitHub:** https://github.com/Pri-OA
 
 ---
+## 📌 Project Information & Data Disclosure
 
-*This is a real work I was employed for, dataset is altered and used as part of my data analytics and business intelligence portfolio. Built using Excel, Power BI and DAX.*
+| Detail | Information |
+|---|---|
+| Project Type | Real Remote Professional Work (Employed Engagement) |
+| Project Period | [August 2025 - November 2025] |
+| Status | Completed |
+| Portfolio Version | Adapted for professional analytics and BI portfolio presentation |
+
+**Professional Work Disclosure:** This project is based on real professional work performed during a remote engagement with RegalEme Cars. The sales analysis, commercial performance reporting, data modelling, dashboard development and business intelligence solutions reflect work undertaken during the engagement.
+
+**Dataset Disclosure:** The dataset presented in this public portfolio repository has been adapted for demonstration and portfolio purposes. It does not reproduce the original company's business dataset or disclose its confidential records. The adapted dataset allows the analytical approach, technical implementation and commercial insights to be demonstrated while protecting the original business information.
